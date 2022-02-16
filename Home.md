@@ -3,7 +3,7 @@
 ## Winter 2022
 
 ### [date]
-Inaugural Meeting!!! </br>
+Inaugural Meeting!!! <br/>
 Location: <br/>
-Topic: Introducing SPECIE2S! </br>
-</br>
+Topic: Introducing SPECIE2S! <br/>
+<br/>
