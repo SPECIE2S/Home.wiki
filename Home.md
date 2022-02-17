@@ -1,9 +1,13 @@
 # Welcome to the SPECIE2S schedule!
 
+We currently don't have a set time for meetings, we'll be working that out soon!
+
+If you'd like to sign up for a meeting and/or be added as a contributor for this git, message LyAndra or Rose.
+
 ## Winter 2022
 
-### [date]
+### 10:00 am on Wednesday, February 22nd
 Inaugural Meeting!!! <br/>
-Location: <br/>
-Topic: Introducing SPECIE2S! <br/>
+Location: Knight Campus Terrace <br/>
+Topic: Introducing SPECIE2S and Rose's Practice Proposal Talk!<br/>
 <br/>
