@@ -11,3 +11,7 @@ Inaugural Meeting!!! <br/>
 Location: Knight Campus Terrace <br/>
 Topic: Introducing SPECIE2S and Rose's Practice Proposal Talk!<br/>
 <br/>
+### 12:00 pm on Monday, March 7th
+Location: Pac 204 and Zoom: https://uoregon.zoom.us/j/97457957193
+Topic:Shannon's Practice Proposal Talk!<br/>
+<br/>
